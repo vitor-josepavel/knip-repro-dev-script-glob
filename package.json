@@ -1,0 +1,13 @@
+{
+  "name": "knip-repro-dev-script-glob",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/emails/*.ts",
+    "knip": "knip --production",
+    "knip:good": "pnpm dlx knip@6.44.2 --production"
+  },
+  "devDependencies": {
+    "knip": "6.57.0"
+  }
+}
